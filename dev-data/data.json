@@ -1,0 +1,101 @@
+[
+  {
+    "id": 0,
+    "productName": "Ripe Plantain",
+    "image": "🍌",
+    "from": "Quindío, Colombia",
+    "nutrients": "Potassium, Vitamin B6",
+    "quantity": "5 lb 🍌",
+    "price": "4.50",
+    "organic": true,
+    "description": "Ripe plantain is a staple in the Colombian table. Sweet and versatile, it can be enjoyed fried, baked, or in 'tentación'. It is an excellent source of natural energy and potassium."
+  },
+  {
+    "id": 1,
+    "productName": "Chocorramo",
+    "image": "🍫",
+    "from": "Bogotá, Colombia",
+    "nutrients": "Energy, Happiness",
+    "quantity": "5 units",
+    "price": "3.00",
+    "organic": false,
+    "description": "Chocorramo is perhaps the most iconic product of Colombian culture. A delicious sliced cake covered by a layer of crunchy chocolate. It's the perfect companion for a snack."
+  },
+  {
+    "id": 2,
+    "productName": "Organic Panela",
+    "image": "🟫",
+    "from": "Santander, Colombia",
+    "nutrients": "Iron, Phosphorus",
+    "quantity": "1 kg",
+    "price": "5.50",
+    "organic": true,
+    "description": "Panela gives energy to Colombians. Obtained from the evaporation of sugar cane juices, it retains all its natural minerals unlike refined sugar."
+  },
+  {
+    "id": 3,
+    "productName": "Single Origin Coffee",
+    "image": "☕",
+    "from": "Coffee Axis, Colombia",
+    "nutrients": "Antioxidants, Caffeine",
+    "quantity": "500g ☕",
+    "price": "12.00",
+    "organic": true,
+    "description": "The best mild coffee in the world. Grown in the high Andean mountains, this coffee offers citrus and sweet notes with an unmistakable aroma that has made Colombia famous."
+  },
+  {
+    "id": 4,
+    "productName": "Fine Aroma Cocoa",
+    "image": "🌰",
+    "from": "Meta Department, Colombia",
+    "nutrients": "Magnesium, Flavonoids",
+    "quantity": "250g",
+    "price": "8.00",
+    "organic": true,
+    "description": "High purity cocoa grown sustainably. With an intense flavor and fruity notes, it is ideal for preparing a traditional table chocolate or for luxury pastry."
+  },
+  {
+    "id": 5,
+    "productName": "Hass Avocado",
+    "image": "🥑",
+    "from": "Arauca, Colombia",
+    "nutrients": "Healthy Fats, Fiber",
+    "quantity": "3 avocados",
+    "price": "6.00",
+    "organic": true,
+    "description": "Colombian Hass avocado is recognized for its creamy texture and high quality. Perfect for a good hogao, salads or simply over a hot arepa."
+  },
+  {
+    "id": 6,
+    "productName": "Export Flowers",
+    "image": "💐",
+    "from": "Bogotá Savanna, Colombia",
+    "nutrients": "Color, Fragrance",
+    "quantity": "1 Bouquet",
+    "price": "15.00",
+    "organic": false,
+    "description": "Colombia is the second largest exporter of flowers in the world. Fresh roses, carnations, and alstroemerias that will fill any space with life and natural color."
+  },
+  {
+    "id": 7,
+    "productName": "Sugar Mango",
+    "image": "🥭",
+    "from": "Magdalena, Colombia",
+    "nutrients": "Vitamin A, Vitamin C",
+    "quantity": "1 kg 🥭",
+    "price": "5.00",
+    "organic": true,
+    "description": "Small, sweet and juicy. The sugar mango is a jewel of the Colombian Caribbean, famous for its extremely sweet flavor and its fiber-free texture."
+  },
+  {
+    "id": 8,
+    "productName": "Corn Arepas",
+    "image": "🫓",
+    "from": "Medellín, Colombia",
+    "nutrients": "Fiber, Carbohydrates",
+    "quantity": "10 units",
+    "price": "4.00",
+    "organic": true,
+    "description": "The arepa is the bread of Colombians. Made from pure threshed corn, they are ideal for breakfast with a bit of campesino cheese and butter."
+  }
+]
